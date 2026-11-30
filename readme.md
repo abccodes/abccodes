@@ -1,6 +1,6 @@
 ##### Current Work
 - UCLA MSCS Student
-- Building AGI for home services
+- Building Fleety
 - Research on closed-loop agentic systems (VAIL & MOBILITY lab) 
 
 ##### Open to chat, please reach out!
